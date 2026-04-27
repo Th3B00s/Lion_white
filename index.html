@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WhiteLion Technology & Software</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg-dark:#0b0f14;
+      --bg-card:#111827;
+      --gold:#d4af37;
+      --blue:#1e3a8a;
+      --text:#e5e7eb;
+      --muted:#9ca3af;
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{
+      font-family:'Poppins',sans-serif;
+      background:
+        linear-gradient(rgba(2,6,23,.88), rgba(2,6,23,.95)),
+        url('c3e5477e-f774-4342-85be-b962df84c163.png') no-repeat center center fixed;
+      background-size:cover;
+      color:var(--text);
+      line-height:1.6;
+    }
+    header{
+      background:rgba(2,6,23,.85);
+      backdrop-filter:blur(6px);
+      border-bottom:1px solid #1f2937;
+      position:sticky;top:0;z-index:1000;
+    }
+    .container{max-width:1200px;margin:auto;padding:1rem}
+    nav{display:flex;align-items:center;justify-content:space-between}
+    .logo{display:flex;align-items:center;gap:.75rem}
+    .logo img{height:48px;max-width:160px;object-fit:contain;filter:drop-shadow(0 0 6px rgba(212,175,55,.4));}
+    .menu{display:flex;gap:1.2rem}
+    .menu a{color:var(--text);text-decoration:none;font-weight:500}
+    .menu a:hover{color:var(--gold)}
+
+    .hero{
+      padding:4rem 1rem;
+      background:linear-gradient(180deg, rgba(2,6,23,.8), rgba(2,6,23,.95));
+    }
+    .hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+    .badge{color:var(--gold);letter-spacing:.1em;text-transform:uppercase;font-size:.75rem}
+    .hero h2{font-size:2.4rem;margin:.5rem 0}
+    .hero p{color:var(--muted);max-width:520px}
+
+    .card{
+      background:linear-gradient(135deg, #020617, #020617);
+      border:1px solid #1f2937;
+      border-radius:16px;
+      padding:2rem;
+      box-shadow:0 0 0 1px rgba(212,175,55,.05), 0 20px 40px rgba(0,0,0,.4);
+    }
+
+    section{padding:4rem 1rem}
+    section h3{font-size:2rem;color:var(--gold);margin-bottom:1rem}
+    section p{color:var(--muted)}
+
+    .services{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.5rem;margin-top:2rem}
+    .service{
+      background:var(--bg-card);
+      border:1px solid #1f2937;
+      border-radius:14px;
+      padding:1.5rem;
+    }
+    .service h4{margin-bottom:.5rem;color:#fff}
+
+    .portfolio-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.5rem;margin-top:2rem}
+    .portfolio-item{
+      background:var(--bg-card);
+      border:1px dashed #374151;
+      border-radius:14px;
+      padding:2rem;
+      text-align:center;
+      color:var(--muted);
+    }
+
+    .contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.5rem;margin-top:2rem}
+    .contact-card{
+      background:var(--bg-card);
+      border:1px solid #1f2937;
+      border-radius:14px;
+      padding:1.5rem;
+      text-align:center;
+    }
+    .contact-card a{display:block;color:var(--gold);text-decoration:none;margin-top:.5rem}
+
+    footer{
+      background:#020617;
+      border-top:1px solid #1f2937;
+      text-align:center;
+      padding:2rem 1rem;
+      color:var(--muted);
+      font-size:.9rem;
+    }
+
+    @media(max-width:900px){
+      .hero-grid{grid-template-columns:1fr}
+      .hero h2{font-size:2rem}
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <nav>
+      <div class="logo">
+        <img src="Tarjeta de presentacion.jpeg" alt="WhiteLion Technology & Software Logo">
+      </div>
+      <div class="menu">
+        <a href="#inicio">Inicio</a>
+        <a href="#portafolio">Portafolio</a>
+        <a href="#contacto">Contacto</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<!-- MODULO INICIO -->
+<section id="inicio" class="hero">
+  <div class="container hero-grid">
+    <div>
+      
+      <h2>WhiteLion Technology & Software</h2>
+      <p>
+        Empresa especializada en soluciones tecnológicas, desarrollo de software y servicios de
+        seguridad informática. Brindamos soporte integral a empresas y personas, combinando
+        innovación, experiencia y tecnología de alto nivel.
+      </p>
+    </div>
+    <div class="card">
+      <h3>Servicios Profesionales</h3>
+      <div class="services">
+        <div class="service"><h4>Desarrollo de Páginas Web</h4><p>Sitios modernos, responsivos y profesionales.</p></div>
+        <div class="service"><h4>Bases de Datos</h4><p>Análisis, diseño y desarrollo de bases de datos.</p></div>
+        <div class="service"><h4>Seguridad Informática</h4><p>Protección de sistemas y buenas prácticas.</p></div>
+        <div class="service"><h4>Sistemas Operativos</h4><p>Instalación, configuración y mantenimiento.</p></div>
+        <div class="service"><h4>Backups</h4><p>Respaldos de información y recuperación.</p></div>
+        <div class="service"><h4>Soporte Técnico</h4><p>PC, laptops y dispositivos móviles.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MODULO PORTAFOLIO -->
+<section id="portafolio">
+  <div class="container">
+   <center> <h3>Portafolio</h3></center>
+    <div class="portfolio-grid">    
+      
+      <div class="portfolio-item">
+  <h4>ID-WEB</h4>
+  <video controls width="100%">
+    <source src="ID-WEB.mp4" type="video/mp4">
+    Pagina Web de Taller de motos "ID-WEB"
+  </video>
+</div>
+<div class="portfolio-item">
+  <h4>El mundo de la fiesta</h4>
+  <video controls width="100%">
+    <source src="Elmundo.mp4" type="video/mp4">
+    Pagina WEB El mundo de la fiesta
+  </video>
+    </div>
+  </div>
+</section>
+
+<!-- MODULO CONTACTO -->
+<center><section id="contacto">
+  <div class="container">
+    <h3>Contacto</h3>
+    <p>Contacta con nosotros a través de nuestras redes oficiales.</p></center>
+
+    <div class="contact-grid">
+      <div class="contact-card">
+        <h4>WhatsApp QR</h4>
+        <img src="Whatssap.jpeg" alt="QR WhatsApp WhiteLion" style="max-width:180px;margin:1rem auto;display:block;border-radius:12px;">
+        <a href="https://wa.me/52133345773288" target="_blank">Abrir chat</a>
+      </div>
+
+      <div class="contact-card">
+        <h4>Instagram QR</h4>
+        <img src="Instagram.jpeg" alt="QR Instagram WhiteLion" style="max-width:180px;margin:1rem auto;display:block;border-radius:12px;">
+        <a href="https://www.instagram.com/whiteliontechnologysoftware" target="_blank">Visita Nuestro Contenido</a>
+      </div>
+     
+      <div class="contact-card">
+        <h4>Facebook</h4>
+        <img src="Facebook.jpg" alt="image" style="max-width:180px;margin:1rem auto;display:block;border-radius:12px;">
+        <a href="https://www.facebook.com/share/1AhbLSGU3o/" target="_blank">Visitanos</a>
+      </div>
+     
+      <div class="contact-card">
+        <h4>Correo</h4>
+        <img src="Outlook.jpg" alt="image" style="max-width:180px;margin:1rem auto;display:block;border-radius:12px;">
+        <a href="mailto:whitelion.software@outlook.com">Informes/Cotizaciones</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2025 WhiteLion Technology & Software · Ingeniería en Desarrollo y Gestión de Software</p>
+</footer>
+
+</body>
+</html>
